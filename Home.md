@@ -2,6 +2,10 @@ Welcome to the population-visualization wiki! updated: 9.10.2018
 
 When describing and comparing population growth in countries, it is useful to see the data as plots. This project is born out of my curiosity to understand current demographic trends and a desire to present these trends graphically. As such, this project will provide different visualization aids to plot population data of user-entered countries. 
 
+Program plots the population of user-entered countries by using a population tracker website's APIs:
+http://api.population.io The project uses Bokeh library for the plots.The documentation for Bokeh 
+can be found here: https://bokeh.pydata.org/en/latest/
+
 The project has started with the creation of a simple visual aid, that is, a population graph for a single country. Over the next few weeks, the project will progress by the addition of functions to the program that will provide increased detail while visually presenting population data across a group of countries. 
 
 Finally, the nature of this project is participatory, so please join in with your criticism, suggestions and code! Through this wiki, the reader will be able to see the results of running the latest features of the project. The reader can experiment by entering their own choice of countries for comparing population data between different types of countries.
